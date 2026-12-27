@@ -1,10 +1,8 @@
-# FLUX.2 klein support starts in Diffusers 0.37 and this release keeps the
-# Hugging Face Hub dependency compatible with Transformers 4.x.
 diffusers==0.37.0
-accelerate>=1.10,<2
-transformers>=4.57,<5
-huggingface-hub>=0.34,<1
-sentencepiece>=0.2,<1
-safetensors>=0.6,<1
-Pillow>=11,<13
-runpod>=1.7,<2
+accelerate==1.9.0
+transformers==4.57.6
+huggingface-hub==0.36.0
+sentencepiece==0.2.3
+safetensors==0.6.2
+Pillow==11.3.0
+runpod==1.12.0
