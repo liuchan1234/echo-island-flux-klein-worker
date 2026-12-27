@@ -1,7 +1,9 @@
-# Diffusers main is required for Flux2KleinPipeline support.
-git+https://github.com/huggingface/diffusers.git
+# FLUX.2 klein support starts in Diffusers 0.37 and this release keeps the
+# Hugging Face Hub dependency compatible with Transformers 4.x.
+diffusers==0.37.0
 accelerate>=1.10,<2
 transformers>=4.57,<5
+huggingface-hub>=0.34,<1
 sentencepiece>=0.2,<1
 safetensors>=0.6,<1
 Pillow>=11,<13
